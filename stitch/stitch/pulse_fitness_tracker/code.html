@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>PULSE - Stay Fit</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;700;800;900&amp;family=Manrope:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#002c0f",
+              "on-secondary-container": "#f7f7ff",
+              "on-background": "#dee5ff",
+              "surface-dim": "#060e20",
+              "surface-bright": "#1f2b49",
+              "surface": "#060e20",
+              "secondary": "#699cff",
+              "surface-container-high": "#141f38",
+              "primary-fixed": "#6bff8f",
+              "on-secondary-fixed": "#003271",
+              "inverse-on-surface": "#4d556b",
+              "tertiary-fixed": "#00e0fd",
+              "inverse-primary": "#006e2f",
+              "secondary-dim": "#699cff",
+              "tertiary-container": "#00e0fd",
+              "on-primary-fixed-variant": "#006a2d",
+              "on-error": "#450900",
+              "inverse-surface": "#faf8ff",
+              "outline-variant": "#40485d",
+              "on-tertiary-fixed-variant": "#005561",
+              "surface-container-low": "#091328",
+              "error-container": "#b92902",
+              "primary-container": "#0abc56",
+              "on-tertiary-fixed": "#00363e",
+              "on-secondary-fixed-variant": "#004da8",
+              "outline": "#6d758c",
+              "background": "#060e20",
+              "surface-container": "#0f1930",
+              "surface-container-highest": "#192540",
+              "tertiary-dim": "#00d1ec",
+              "primary-fixed-dim": "#5bf083",
+              "primary": "#6bff8f",
+              "on-surface": "#dee5ff",
+              "surface-tint": "#6bff8f",
+              "secondary-fixed": "#bfd1ff",
+              "on-primary-fixed": "#004a1d",
+              "primary-dim": "#5bf083",
+              "on-tertiary": "#005561",
+              "on-secondary": "#001e4a",
+              "on-tertiary-container": "#004b56",
+              "secondary-fixed-dim": "#a9c4ff",
+              "error-dim": "#d53d18",
+              "surface-variant": "#192540",
+              "on-surface-variant": "#a3aac4",
+              "tertiary-fixed-dim": "#00d1ec",
+              "tertiary": "#7de9ff",
+              "secondary-container": "#005ac2",
+              "on-error-container": "#ffd2c8",
+              "on-primary": "#005f28",
+              "error": "#ff7351",
+              "surface-container-lowest": "#000000"
+            },
+            fontFamily: {
+              "headline": ["Lexend"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .neon-glow {
+            filter: drop-shadow(0 0 15px rgba(107, 255, 143, 0.4));
+        }
+        .bg-mesh {
+            background-color: #060e20;
+            background-image: 
+                radial-gradient(at 0% 0%, rgba(107, 255, 143, 0.08) 0px, transparent 50%),
+                radial-gradient(at 100% 100%, rgba(104, 156, 255, 0.05) 0px, transparent 50%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body min-h-screen flex flex-col items-center justify-center overflow-hidden bg-mesh">
+<!-- Splash Screen Container -->
+<main class="relative w-full max-w-md mx-auto h-screen flex flex-col items-center justify-center px-8">
+<!-- Subtle Background Glows -->
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-96 h-96 bg-primary/10 blur-[120px] rounded-full pointer-events-none"></div>
+<div class="absolute bottom-0 right-0 w-64 h-64 bg-secondary/5 blur-[100px] rounded-full pointer-events-none"></div>
+<!-- App Logo & Branding Section -->
+<div class="relative z-10 flex flex-col items-center text-center space-y-8">
+<!-- Central Kinetic Element -->
+<div class="relative group">
+<!-- Decorative Ring -->
+<div class="absolute -inset-6 rounded-full border border-primary/20 scale-110"></div>
+<div class="absolute -inset-10 rounded-full border border-secondary/10 scale-125 opacity-50"></div>
+<!-- Main Logo -->
+<div class="bg-surface-container-highest/80 backdrop-blur-xl w-32 h-32 rounded-full flex items-center justify-center shadow-[0_0_40px_rgba(107,255,143,0.15)] relative overflow-hidden">
+<!-- Internal Glow -->
+<div class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent"></div>
+<!-- JSON Guided Branding Name -->
+<span class="font-headline font-black text-4xl text-primary tracking-tighter neon-glow">
+                        PULSE
+                    </span>
+</div>
+</div>
+<!-- Tagline with Energetic Typography -->
+<div class="space-y-3">
+<h1 class="font-headline font-extrabold text-5xl md:text-6xl text-on-surface leading-tight tracking-tight uppercase">
+                    Stay Fit
+                </h1>
+<p class="font-body text-on-surface-variant text-lg tracking-wide max-w-[280px] mx-auto leading-relaxed">
+                    Track your velocity. Beat your records. Feel the energy.
+                </p>
+</div>
+</div>
+<!-- Loading / Progress Indicator -->
+<div class="absolute bottom-24 flex flex-col items-center space-y-4">
+<div class="w-48 h-1.5 bg-surface-container-highest rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-secondary w-2/3 rounded-full"></div>
+</div>
+<span class="font-label text-xs uppercase tracking-[0.2em] text-primary/60 font-semibold">
+                Initializing System
+            </span>
+</div>
+<!-- Decorative Background Element (Image) -->
+<div class="absolute inset-0 -z-10 opacity-20 grayscale pointer-events-none">
+<img alt="Abstract High Velocity Motion" class="w-full h-full object-cover" data-alt="Close-up of a high-tech athletic fabric texture with glowing green neon fiber optics running through dark navy mesh" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTCeeQpcEFTE1fFvlR5FbSa4bvRzZfdvt9kev4arZuQQlYuDxZixqhE2BLQNWbyVfdgciVjB1HnsqifmGpHo2OPotc2ShV6xQSXPu4HBxV9OmbUpUpj0eywXmx-FBv4ok80-59dC0tuWbMwSStirG6Ici0rqJDX73gyNi2i-EuiMskAGZ8ZK8gBN_PWeY5Xo4_edpo7a5dMEAUrk5nB0tsYTRj6e2Io_jAQWQ8QsbjNJbNXUeX3ise1GR0NtJJSbm2TAh_FkXl6Iw"/>
+</div>
+</main>
+<!-- Footer Meta -->
+<div class="fixed bottom-8 text-center w-full px-6 z-20">
+<p class="font-label text-[10px] uppercase tracking-widest text-on-surface-variant/40">
+            Powered by Kinetic Engine v4.0
+        </p>
+</div>
+</body></html>

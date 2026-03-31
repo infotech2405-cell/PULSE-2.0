@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;800;900&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary-container": "#002c0f",
+              "on-secondary-container": "#f7f7ff",
+              "on-background": "#dee5ff",
+              "surface-dim": "#060e20",
+              "surface-bright": "#1f2b49",
+              "surface": "#060e20",
+              "secondary": "#699cff",
+              "surface-container-high": "#141f38",
+              "primary-fixed": "#6bff8f",
+              "on-secondary-fixed": "#003271",
+              "inverse-on-surface": "#4d556b",
+              "tertiary-fixed": "#00e0fd",
+              "inverse-primary": "#006e2f",
+              "secondary-dim": "#699cff",
+              "tertiary-container": "#00e0fd",
+              "on-primary-fixed-variant": "#006a2d",
+              "on-error": "#450900",
+              "inverse-surface": "#faf8ff",
+              "outline-variant": "#40485d",
+              "on-tertiary-fixed-variant": "#005561",
+              "surface-container-low": "#091328",
+              "error-container": "#b92902",
+              "primary-container": "#0abc56",
+              "on-tertiary-fixed": "#00363e",
+              "on-secondary-fixed-variant": "#004da8",
+              "outline": "#6d758c",
+              "background": "#060e20",
+              "surface-container": "#0f1930",
+              "surface-container-highest": "#192540",
+              "tertiary-dim": "#00d1ec",
+              "primary-fixed-dim": "#5bf083",
+              "primary": "#6bff8f",
+              "on-surface": "#dee5ff",
+              "surface-tint": "#6bff8f",
+              "secondary-fixed": "#bfd1ff",
+              "on-primary-fixed": "#004a1d",
+              "primary-dim": "#5bf083",
+              "on-tertiary": "#005561",
+              "on-secondary": "#001e4a",
+              "on-tertiary-container": "#004b56",
+              "secondary-fixed-dim": "#a9c4ff",
+              "error-dim": "#d53d18",
+              "surface-variant": "#192540",
+              "on-surface-variant": "#a3aac4",
+              "tertiary-fixed-dim": "#00d1ec",
+              "tertiary": "#7de9ff",
+              "secondary-container": "#005ac2",
+              "on-error-container": "#ffd2c8",
+              "on-primary": "#005f28",
+              "error": "#ff7351",
+              "surface-container-lowest": "#000000"
+            },
+            fontFamily: {
+              "headline": ["Lexend"],
+              "body": ["Manrope"],
+              "label": ["Manrope"]
+            },
+            borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #060e20;
+            color: #dee5ff;
+            font-family: 'Manrope', sans-serif;
+        }
+        .kinetic-gradient {
+            background: linear-gradient(135deg, #6bff8f 0%, #0abc56 100%);
+        }
+        .glass-panel {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background min-h-screen pb-32">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-[#060e20]/80 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full overflow-hidden bg-surface-container-highest">
+<img alt="User profile" class="w-full h-full object-cover" data-alt="Close up portrait of a sporty young man with athletic build looking confidently at camera in low moody lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2Bveb0yggk8JbHn8Qd6kl-Y1A4JeVSkT60ZuwBkVBd3rb4qCYVpnjfabKVVScM_ppR0U0ieSVBrEnk2IJt1RFYzvix1Iu9nCaCs_JKfXEVmT21xCA9F8haHg6YhKAhalMTKMCSHSCz8a31e_YWMDlEE1LxeI52k6GkbcD8pB5DXKC4ofKGn-luCLOqPzjax4EMEF8zQ0xroualGSU7nFX5l2q9zflgAdh2sKpLCBzO3inL-M1cJgoU5Xkb7dV9U6HGPDmRM3w6ZE"/>
+</div>
+<h1 class="font-lexend text-display-lg uppercase tracking-wider text-2xl font-black text-[#6bff8f] drop-shadow-[0_0_8px_rgba(107,255,143,0.4)]">PULSE</h1>
+</div>
+<div class="text-[#6bff8f] hover:opacity-80 transition-opacity active:scale-95 duration-200 cursor-pointer">
+<span class="material-symbols-outlined text-2xl">bolt</span>
+</div>
+</header>
+<main class="pt-24 px-6 max-w-2xl mx-auto">
+<!-- Timer Section (Kinetic Editorial) -->
+<section class="mb-10 text-center relative overflow-hidden rounded-3xl p-8 bg-surface-container-low">
+<div class="absolute -top-20 -right-20 w-64 h-64 bg-primary/10 rounded-full blur-3xl"></div>
+<div class="relative z-10">
+<p class="font-headline text-on-surface-variant uppercase tracking-[0.2em] text-xs mb-2">Current Session</p>
+<div class="flex flex-col items-center">
+<span class="font-headline text-[5rem] font-black leading-none text-primary drop-shadow-[0_0_15px_rgba(107,255,143,0.2)]">
+                        45:00
+                    </span>
+<div class="flex gap-2 mt-4">
+<span class="px-3 py-1 rounded-full bg-surface-container-highest text-secondary text-xs font-bold uppercase tracking-tighter">HIIT Phase 1</span>
+<span class="px-3 py-1 rounded-full bg-surface-container-highest text-tertiary text-xs font-bold uppercase tracking-tighter">420 KCAL</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Start Button -->
+<div class="mb-12">
+<button class="w-full kinetic-gradient text-on-primary-container font-headline font-extrabold text-xl py-5 rounded-full shadow-[0_10px_30px_rgba(107,255,143,0.3)] hover:brightness-110 active:scale-[0.96] transition-all duration-200 uppercase tracking-widest">
+                Start Workout
+            </button>
+</div>
+<!-- Exercise List -->
+<section>
+<div class="flex justify-between items-end mb-6">
+<h2 class="font-headline text-2xl font-bold text-on-surface">Exercise Queue</h2>
+<span class="text-on-surface-variant font-body text-sm">6 Total Exercises</span>
+</div>
+<div class="space-y-4">
+<!-- Squats Card -->
+<div class="group bg-surface-container-highest p-4 rounded-3xl flex items-center gap-5 transition-transform duration-200 active:scale-[0.98]">
+<div class="w-20 h-20 rounded-2xl overflow-hidden bg-surface-dim flex-shrink-0">
+<img alt="Squats" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" data-alt="Athletic person performing a deep squat in a dark high-tech gym with neon green accent lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCTfNIyEbDfq52KBbH4wbjeA2ctWkB_TfVm_vlBsA95-5OT4d3aAFysv2XQXIBQwHoEfIlafB0hljDzT4jMrT8WZZt0RR9rHG5AN7RP6--aOsHF11DqaAOmaQUh7pZPn8SUk_xcMCl9d3YmdQDkwQw_KokTMHBInLyvguRpNT9KEzJbo5IYlhZpjE4CSpU2KiIqcUBgnb3PjSnkkiZDSSoSk2ZoKHNmPVHQhsid2mv-a9OrkwFlicr4qzHWVk8mQsvuQiK5BIpFeGY"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline text-lg font-semibold text-on-surface">Weighted Squats</h3>
+<p class="text-on-surface-variant text-sm font-medium">12 Reps • 4 Sets</p>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="text-secondary font-headline font-bold">03:00</span>
+<span class="material-symbols-outlined text-on-surface-variant/40">drag_handle</span>
+</div>
+</div>
+<!-- Pushups Card -->
+<div class="group bg-surface-container-highest p-4 rounded-3xl flex items-center gap-5 transition-transform duration-200 active:scale-[0.98]">
+<div class="w-20 h-20 rounded-2xl overflow-hidden bg-surface-dim flex-shrink-0">
+<img alt="Pushups" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" data-alt="Muscular individual doing diamond pushups on a dark floor with cool blue studio lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDKZwpF_z-Aja6uu38CtoCymuELcoyTRntaDhT4fMEzN6PRV3F0X6oWQGf1os89PfF266mkm-2mXeQLy3sVTd220YLV-fvqM_asll7vF_NzqbgyqfzQj0FmZuwfsQ0vD4UZK11ZLmxzidFP1f5ERM5rexTn2OlbxAwBtBZgpix-RM2QfoPp9ph_OZV4AJjclhDI9l7avtjUspXAs9u-Xff2Jg53XbZpyiM26_yZPkxd_FRXIjtvRSoeUgxkG0n_oKOGjAv7GnGDigA"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline text-lg font-semibold text-on-surface">Explosive Pushups</h3>
+<p class="text-on-surface-variant text-sm font-medium">15 Reps • 3 Sets</p>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="text-secondary font-headline font-bold">02:30</span>
+<span class="material-symbols-outlined text-on-surface-variant/40">drag_handle</span>
+</div>
+</div>
+<!-- Plank Card (Active State Simulation) -->
+<div class="group bg-surface-container-highest p-4 rounded-3xl border-2 border-primary/20 flex items-center gap-5 transition-transform duration-200 active:scale-[0.98]">
+<div class="w-20 h-20 rounded-2xl overflow-hidden bg-surface-dim flex-shrink-0 relative">
+<img alt="Plank" class="w-full h-full object-cover opacity-80" data-alt="Side view of a woman holding a perfect plank position on a yoga mat in a minimalist dark studio" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCpVqVraJw8gOhKPvQIoHeZZv_yTloMCaFNzm2_f6oMlZECud8LILbrXePYE5Sh92fktQAKhoJQ_6NPXNkkgUSjSuBsM6irOcYgdova4kTzi-A7iMZQDt_hmJqGoeVUbaW45gPsHCNBBaILdRFEE0CIW64bH0RCpgGzelHF04otwkJW0HHtBsL3pO_BDsvcct_1bzyBkmstQ75ip3lMI_PP8To8e-ld3EaisYNS-5wGu8sdQ6Vh1qmlAu4wBU18aTku0DTs3Y4N0E0"/>
+<div class="absolute inset-0 bg-primary/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</div>
+</div>
+<div class="flex-grow">
+<div class="flex items-center gap-2">
+<h3 class="font-headline text-lg font-semibold text-primary">Core Plank</h3>
+<span class="w-1.5 h-1.5 rounded-full bg-primary animate-pulse"></span>
+</div>
+<p class="text-on-surface-variant text-sm font-medium">Hold for time</p>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="text-primary font-headline font-black">01:00</span>
+<span class="material-symbols-outlined text-primary/40">drag_handle</span>
+</div>
+</div>
+<!-- Mountain Climbers Card -->
+<div class="group bg-surface-container-highest p-4 rounded-3xl flex items-center gap-5 transition-transform duration-200 active:scale-[0.98]">
+<div class="w-20 h-20 rounded-2xl overflow-hidden bg-surface-dim flex-shrink-0">
+<img alt="Mountain Climbers" class="w-full h-full object-cover opacity-80 group-hover:opacity-100 transition-opacity" data-alt="Intense athlete doing mountain climbers exercise with motion blur indicating high speed activity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBCBFpijlNmvqUp6yyRqEvk7_cvWHvksqrno5OsMALgYXQY-Nnp-l1G0RJon6qX4S6mZbnxCgbZ6w_-Mj37rq1AC4AXg8Wju6n6alkXwuU15QDDG7i8Xd5l_JTfbVon-jLvGFfugqkuWYtVqAjjgqjWzGdr2qL7djCiK3XOE8YgEs9glMfegdl0X2K_HIwUUymIZNJmTIos2bqLZUxHFM0SORoFLJEZ5panClpx2W5ObBQFz-oY9UojJfgjkJDrNfuQGlbkQjf93kA"/>
+</div>
+<div class="flex-grow">
+<h3 class="font-headline text-lg font-semibold text-on-surface">Mountain Climbers</h3>
+<p class="text-on-surface-variant text-sm font-medium">45 Sec • 4 Sets</p>
+</div>
+<div class="flex flex-col items-end gap-1">
+<span class="text-secondary font-headline font-bold">04:00</span>
+<span class="material-symbols-outlined text-on-surface-variant/40">drag_handle</span>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-6 left-4 right-4 rounded-3xl h-20 z-50 bg-[#192540]/80 backdrop-blur-2xl flex justify-around items-center px-4 shadow-[0_12px_32px_rgba(6,14,32,0.4)]">
+<a class="flex items-center justify-center text-[#a3aac4] w-14 h-14 hover:bg-[#192540] transition-colors active:scale-[0.96]" href="#">
+<span class="material-symbols-outlined">home</span>
+</a>
+<a class="flex items-center justify-center bg-[#6bff8f]/10 text-[#6bff8f] rounded-2xl w-14 h-14 shadow-[0_0_15px_rgba(107,255,143,0.3)] transition-colors active:scale-[0.96]" href="#">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">fitness_center</span>
+</a>
+<a class="flex items-center justify-center text-[#a3aac4] w-14 h-14 hover:bg-[#192540] transition-colors active:scale-[0.96]" href="#">
+<span class="material-symbols-outlined">query_stats</span>
+</a>
+<a class="flex items-center justify-center text-[#a3aac4] w-14 h-14 hover:bg-[#192540] transition-colors active:scale-[0.96]" href="#">
+<span class="material-symbols-outlined">person</span>
+</a>
+</nav>
+</body></html>
